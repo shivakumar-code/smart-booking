@@ -1,0 +1,199 @@
+/* ===== Base Layout ===== */
+.splash-container {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+  background: #000;
+  font-family: "Inter", sans-serif;
+}
+
+/* Background Image */
+.background-image {
+  position: absolute;
+  inset: 0;
+  background-image: url("/beach-bg.jpg"); /* Replace with your asset */
+  background-size: cover;
+  background-position: center;
+  filter: brightness(0.85);
+  z-index: 0;
+}
+
+/* ===== Splash Screen ===== */
+.splash-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #fff;
+  z-index: 2;
+}
+
+.logo {
+  width: 110px;
+  height: auto;
+  margin-bottom: 12px;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.subtitle {
+  font-size: 1rem;
+  margin-top: 5px;
+  opacity: 0.9;
+}
+
+.powered {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.ai-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  border: 2px solid orange;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); opacity: 0.7; }
+  50% { transform: scale(1.1); opacity: 1; }
+  100% { transform: scale(1); opacity: 0.7; }
+}
+
+/* ===== Login Card ===== */
+.login-card {
+  width: 90%;
+  max-width: 420px;
+  padding: 25px;
+  background: rgba(255, 255, 255, 0.17);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  color: #fff;
+  position: absolute;
+  top: 55%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 3;
+}
+
+.login-title {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+
+/* Inputs */
+.input {
+  width: 100%;
+  padding: 14px;
+  margin-top: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.3);
+  color: white;
+  font-size: 1rem;
+}
+
+.input::placeholder {
+  color: #eee;
+}
+
+/* Buttons */
+.login-btn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 18px;
+  background: linear-gradient(90deg, #ff7a00, #ff4800);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-weight: bold;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.divider {
+  text-align: center;
+  margin: 18px 0;
+  opacity: 0.8;
+}
+
+/* Social Buttons */
+.social-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.google-btn,
+.apple-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.google-btn {
+  background: white;
+  color: #333;
+}
+
+.apple-btn {
+  background: #000;
+  color: white;
+}
+
+/* Signup Text */
+.signup-text {
+  text-align: center;
+  margin-top: 12px;
+}
+
+.signup-link {
+  color: #ff9800;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Power by AI bottom */
+.bottom-powered {
+  margin-top: 20px;
+}
+
+/* ===== Animations ===== */
+.fade-in {
+  animation: fadeIn 1.3s ease forwards;
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translate(-50%, -48%); }
+  100% { opacity: 1; transform: translate(-50%, -50%); }
+}
+
+.slide-up {
+  animation: slideUp 0.9s ease forwards;
+}
+
+@keyframes slideUp {
+  0% { opacity: 0; transform: translate(-50%, -40%); }
+  100% { opacity: 1; transform: translate(-50%, -50%); }
+}
+
+/* ===== Desktop Layout ===== */
+@media (min-width: 900px) {
+  .login-card {
+    top: 50%;
+  }
+}

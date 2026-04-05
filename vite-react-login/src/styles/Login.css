@@ -1,0 +1,91 @@
+:root{
+  --bg1: #4f46e5;
+  --bg2: #06b6d4;
+  --card: #ffffff;
+  --text: #0f172a;
+  --muted: #6b7280;
+  --accent: #2563eb;
+}
+
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{
+  margin:0;
+  font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(135deg, #a3a2ae, #6cdef2);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* center page */
+.login-page{
+  min-height: auto;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:32px;
+}
+
+/* card */
+.login-card{
+  width: 42vw;
+  max-width:42vw;
+  background:linear-gradient(180deg, rgba(255,255,255,0.95), rgba(255,255,255,0.9));
+  border-radius:12px;
+  padding:28px;
+  box-shadow: 0 10px 30px rgba(2,6,23,0.35);
+  color:var(--text);
+  border:1px solid rgba(15,23,42,0.06);
+}
+
+/* header */
+.login-title{
+  margin:0 0 6px 0;
+  font-size:22px;
+  font-weight:600;
+}
+.login-sub{
+  margin:0 0 18px 0;
+  color:var(--muted);
+  font-size:13px;
+}
+
+/* form */
+.login-form{display:flex;flex-direction:column;gap:12px}
+.form-group{display:flex;flex-direction:column;gap:6px}
+label{font-size:13px;color:var(--muted)}
+.input{
+  padding:10px 12px;
+  border-radius:8px;
+  border:1px solid rgba(15,23,42,0.08);
+  background:transparent;
+  font-size:14px;
+  outline:none;
+  transition:box-shadow .15s, border-color .15s, transform .02s;
+}
+.input:focus{
+  border-color:rgba(37,99,235,0.9);
+  box-shadow:0 6px 18px rgba(37,99,235,0.08);
+  transform:translateY(-1px);
+}
+
+/* button */
+.btn{
+  margin-top:6px;
+  padding:10px 12px;
+  background:var(--accent);
+  color:white;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  font-weight:600;
+  letter-spacing:0.2px;
+  transition:transform .12s, box-shadow .12s;
+}
+.btn:hover{ transform:translateY(-3px); box-shadow:0 10px 25px rgba(37,99,235,0.18); }
+.btn:active{ transform:translateY(-1px); }
+
+/* footer links */
+.login-footer{ display:flex; justify-content:space-between; margin-top:14px; font-size:13px; }
+.link{ color:var(--muted); text-decoration:none; }
+.link:hover{ color:var(--text); text-decoration:underline; }
